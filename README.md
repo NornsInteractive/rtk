@@ -55,6 +55,10 @@ rtk filters and compresses command outputs before they reach your LLM context. S
 
 > Estimates based on medium-sized TypeScript/Rust projects. Actual savings vary by project size.
 
+## Try a read-only command first
+
+After installing the right RTK executable, compare `git status` and `rtk git status` in a disposable checkout, then check `rtk gain`. Verify important dirty/untracked information is retained; use the original command when compact output lacks diagnostic details. Check `rtk --version`; actual savings depend on command and output. Agent-wide hooks modify tool configuration, so review the scope before installing hooks. Upstream [rtk-ai/rtk](https://github.com/rtk-ai/rtk) badges and releases are not independent fork claims.
+
 ## Installation
 
 ### Homebrew (recommended)
