@@ -47,6 +47,10 @@ rtk 在命令输出到达 LLM 上下文之前进行过滤和压缩。单一 Rust
 | `cargo test` / `npm test` | 5x | 25,000 | 2,500 | -90% |
 | **总计** | | **~118,000** | **~23,900** | **-80%** |
 
+## 先试只读命令
+
+安装对应 RTK 后在独立 checkout 比较 `git status` 与 `rtk git status`，再运行 `rtk gain`。核对关键修改/未追踪信息；调试缺细节时用原命令。用 `rtk --version` 确认程序，实际节省取决于命令与输出。全局 hook 会修改工具配置，先确认范围。上游 [rtk-ai/rtk](https://github.com/rtk-ai/rtk) 标识与发行版不代表此分支已独立发布。
+
 ## 安装
 
 ### Homebrew（推荐）
